@@ -162,6 +162,21 @@ cython_debug/
 
 staticfiles/
 
+# Logs #
+logs/*
+!logs/.gitkeep
+
+# Backups #
+backups/*
+!backups/.gitkeep
+*.sql
+
+# Environment files #
+.env
+.env.local
+.env.prod
+.env.*.local
+
 # PyCharm
 #  JetBrains specific template is maintainted in a separate JetBrains.gitignore that can
 #  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
